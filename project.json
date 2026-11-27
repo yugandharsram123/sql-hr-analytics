@@ -1,0 +1,10 @@
+{
+  "project": "SQL-Based Employee & HR Analytics System",
+  "database": "PostgreSQL 14+",
+  "sample_data": "Synthetic fictional records",
+  "execution_order": [
+    "sql/01_schema.sql",
+    "sql/02_seed_data.sql",
+    "sql/03_reporting_views.sql"
+  ]
+}
